@@ -12,4 +12,9 @@ export default defineConfig({
     prerender: { enabled: true },
   },
   nitro: false,
+  vite: {
+    preview: {
+      host: "127.0.0.1",
+    },
+  },
 });
